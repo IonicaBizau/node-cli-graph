@@ -12,7 +12,6 @@ var g = new CliGraph();
 ```
 
 #### Params
-
 - **Object** `options`: An object containing the following fields:
  - `height` (Number): The graph height (default: `40`).
  - `width` (Number): The graph width (default: `60`).
@@ -36,7 +35,6 @@ var g = new CliGraph();
 Adds a point on the `x` and `y` coordinates.
 
 #### Params
-
 - **Number** `x`: The `x` coordinate.
 - **Number** `y`: The `y` coordinate.
 - **String** `chr`: The point character (default: the one provided in defaults).
@@ -48,7 +46,6 @@ Adds a point on the `x` and `y` coordinates.
 Checks if on given coordinates there is a point.
 
 #### Params
-
 - **Number** `x`: The `x` coordinate.
 - **Number** `y`: The `y` coordinate.
 - **String** `chr`: The point character (default: the one provided in defaults).
@@ -63,7 +60,6 @@ Stringifies the graph.
 Adds the function on the graph, iterating the x axis.
 
 #### Params
-
 - **Function** `foo`: A function that receives `x` as the first parameter and returns the `y` value.
 - **Number** `min`: The minimum `x` (default: the lowest possible value).
 - **Number** `max`: The maximum `x`.(default: the highest possible value).
@@ -76,7 +72,6 @@ Adds the function on the graph, iterating the x axis.
 Adds the function on the graph, iterating the y axis.
 
 #### Params
-
 - **Function** `foo`: A function that receives `y` as the first parameter and returns the `x` value.
 - **Number** `min`: The minimum `y` (default: the lowest possible value).
 - **Number** `max`: The maximum `y`.(default: the highest possible value).
